@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name ="viewport" content="width=device-width,initial-scale=1.0">
+        <title>NPC Creator/Tracker</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" />
+        <script src="script/npc.js"></script>
+        <script src="script/app.js"></script>
+
+    </head>
+    <body>
+        <div id="app">
+            <header>
+                <h1><img src="img/logoJoNPC.png" alt="NPC Tracker Logo" class="logo"></i>Adventurer's Journal<div id="message-box" class="hidden"></div></h1>
+            </header>
+            <nav>
+                <a href="#"><i class="fa-solid fa-house"></i>Home</a>
+                <a href="#"><i class="fa-solid fa-plus"></i>Add NPC</a>
+                <a href="#"><i class="fa-solid fa-people-group"></i>Companions</a>
+                <a href="#"><i class="fa-solid fa-map-location-dot"></i>Maps</a>
+                <a href="#"><i class="fa-solid fa-book-open-reader"></i>Notes</a>
+                <!-- <div id="message-box" class="hidden"></div> -->
+            </nav>
+            <main>
+                <section id="search-bar">
+                    <button id="toggle-camp"><i class="fa-solid fa-fire"></i>Camp Mode</button>
+                    <input
+                      type="text"
+                      id="npc-search"
+                      placeholder="Search NPCs"
+                    />
+                    <button id="show-all"><i class="fa-solid fa-eye"></i>Show All</button>
+                    <button id="clear-all"><i class="fa-solid fa-eye-slash"></i>Clear All</button>
+                  </section>
+                <section id ="npc-cards">
+                    
+                </section>
+            </main>
+            <footer>
+                <small>&copy; 2025 NPC Tracker</small>
+            </footer>
+        </div>
+
+    </body>
+</html>
